@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const SITE = "https://paggini.com";
-const SKIP_DIRS = new Set(["dist", "node_modules", "scripts", ".git", ".github", ".vercel"]);
+const SKIP_DIRS = new Set(["dist", "node_modules", "scripts", ".git", ".github", ".vercel", "design-preview"]);
 const STATIC_DIRS = ["css", "js"];
 const STATIC_FILES = ["robots.txt", "sitemap.xml"];
 
